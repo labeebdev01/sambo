@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sambo Hospital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <h2 class="logo">Sambo Hospital</h2>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home-section">
+    <div class="hero">
+      <h1>Welcome to Sambo Hospital</h1>
+      <p>Your Health, Our Priority</p>
+      <a href="#contact" class="btn">Book Appointment</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <h2>About Us</h2>
+    <p>
+      Sambo Hospital is a leading healthcare provider dedicated to offering
+      exceptional medical care with compassion. Our modern facilities and
+      experienced staff ensure you receive the best possible treatment.
+    </p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services-section">
+    <h2>Our Services</h2>
+    <div class="service-container">
+      <div class="service-card">
+        <h3>Emergency Care</h3>
+        <p>24/7 emergency response for critical cases.</p>
+      </div>
+      <div class="service-card">
+        <h3>Diagnostics</h3>
+        <p>Advanced laboratory and imaging services.</p>
+      </div>
+      <div class="service-card">
+        <h3>Surgery</h3>
+        <p>Modern surgical procedures with skilled surgeons.</p>
+      </div>
+      <div class="service-card">
+        <h3>Pharmacy</h3>
+        <p>Fully stocked pharmacy with expert advice.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors Section -->
+  <section id="doctors" class="doctors-section">
+    <h2>Meet Our Doctors</h2>
+    <div class="doctor-container">
+      <div class="doctor-card">
+        <img src="https://via.placeholder.com/150" alt="Doctor 1">
+        <h3>Dr. Amina Bello</h3>
+        <p>Cardiologist</p>
+      </div>
+      <div class="doctor-card">
+        <img src="https://via.placeholder.com/150" alt="Doctor 2">
+        <h3>Dr. Musa Abdullahi</h3>
+        <p>Pediatrician</p>
+      </div>
+      <div class="doctor-card">
+        <img src="https://via.placeholder.com/150" alt="Doctor 3">
+        <h3>Dr. Fatima Ali</h3>
+        <p>Surgeon</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Sambo Hospital. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
